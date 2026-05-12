@@ -1,0 +1,10 @@
+name = "my-starter-worker"
+main = "index.js"
+compatibility_date = "2026-05-12"
+
+# [vars]
+# MY_VARIABLE = "value"
+
+# [[kv_namespaces]]
+# binding = "MY_KV"
+# id = "xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx"
